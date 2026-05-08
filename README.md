@@ -1,5 +1,50 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building full-stack web applications using Java (Spring Boot & MVC)<br>Enhancing my project MediVault – Patient Record Management System<br>Developing secure systems with OTP authentication & role-based access<br>👯 I’m looking to collaborate on<br>Java + Spring Boot backend projects<br>Healthcare or social impact platforms<br>Open-source projects related to web development & APIs<br>🤝 I’m looking for help with<br>System Design concepts for real-world applications<br>Advanced backend optimization & scalability<br>Improving deployment & DevOps skills<br>🌱 I’m currently learning<br>Advanced Java & Spring Boot<br>System Design fundamentals<br>Database optimization (MySQL, PostgreSQL, MongoDB)<br>Improving JavaScript for dynamic UI<br>💬 Ask me about<br>Java (MVC Architecture, Servlets, JSP)<br>Spring Boot & REST APIs<br>Full-stack development (HTML, CSS, JS, Bootstrap)<br>Database management<br>My projects like MediVault & Say No to Hunger<br>⚡ Fun fact<br>I love building real-world impactful projects like healthcare and food donation platforms 🚀<br>I enjoy learning by building, not just theory
+# 💫 About Me
+
+* 🚀 Java Developer & Full-Stack Developer 
+* Focused on building secure, scalable, and impactful real-world applications.
+
+---
+
+## 🔭 Currently Working On
+
+* Building full-stack web applications using **Java, Spring Boot & MVC**
+* Enhancing **MediVault – Patient Record Management System**
+* Developing secure systems with **OTP Authentication & Role-Based Access**
+* Creating impactful platforms like **Say No To Hunger**
+
+---
+
+## 👯 Looking to Collaborate On
+
+* Java & Spring Boot backend projects
+* REST API development
+* Healthcare & social-impact platforms
+* Open-source web development projects
+
+---
+
+## 🤝 Looking For Help With
+
+* System Design for scalable applications
+* Backend optimization & performance tuning
+---
+
+## 💬 Ask Me About
+
+* Java (Servlets, JSP, MVC Architecture)
+* Spring Boot & REST APIs
+* Full-Stack Development
+* HTML, CSS, JavaScript & Bootstrap
+* Database Management
+* Projects like **MediVault** & **Say No To Hunger**
+
+---
+
+## ⚡ Fun Fact
+
+I enjoy building technology that solves real-world problems — especially in healthcare and social impact domains.
+I believe the best way to learn is by building practical projects 🚀
+
 
 
 ## 🌐 Socials:
@@ -13,6 +58,4 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ashvarya2204&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Ashvarya2204&icon=2&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+>
