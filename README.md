@@ -1,6 +1,6 @@
 # 💫 About Me
 
-* 🚀 Java Developer & Full-Stack Developer 
+* 🚀 Java Developer
 * Focused on building secure, scalable, and impactful real-world applications.
 
 ---
